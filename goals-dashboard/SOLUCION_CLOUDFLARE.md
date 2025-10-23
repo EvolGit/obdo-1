@@ -1,5 +1,20 @@
 # 🔧 Solución: Aplicación No Visible en evolapps.pro
 
+## 🎉 NUEVO: Subdominio clientes.evolapps.pro Configurado
+
+**Ver documentación completa**: [CONFIGURACION_SUBDOMINIO_CLIENTES.md](./CONFIGURACION_SUBDOMINIO_CLIENTES.md)
+
+### Dominios Activos
+- ✅ **evolapps.pro** → Goals Dashboard
+- ✅ **clientes.evolapps.pro** → Goals Dashboard (NUEVO)
+
+**Acción requerida en Cloudflare**:
+1. Activar proxy (nube naranja) para el registro A "clientes"
+2. Purgar caché de Cloudflare
+3. Esperar 2-3 minutos
+
+---
+
 ## ✅ Estado Actual del Servidor
 
 Tu servidor está **100% configurado y funcionando correctamente**:
@@ -7,10 +22,11 @@ Tu servidor está **100% configurado y funcionando correctamente**:
 ```
 ✅ Aplicación: Online en puerto 3000
 ✅ PM2: Funcionando con auto-inicio
-✅ Apache: Configurado como proxy reverso
+✅ Apache: Configurado como proxy reverso (2 dominios)
 ✅ SSL: Certificados de Cloudflare instalados
 ✅ Firewall: Puertos 80 y 443 abiertos
 ✅ Variables de entorno: Configuradas correctamente
+✅ Subdominio clientes.evolapps.pro: Configurado
 ```
 
 ### Verificación Local (Funciona ✅)
